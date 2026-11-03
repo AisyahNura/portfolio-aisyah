@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Aisyah Nur Aini — interactive storytelling presentation.">
+  <title>Aisyah Nur Aini — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#introduction" aria-label="Aisyah Nur Aini home">
+      <span class="brand-mark">AN</span>
+      <span class="brand-name">Aisyah Nur Aini</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#introduction" class="nav-link active" data-section="0"><span>01</span><span data-i18n="nav.introduction">Introduction</span></a>
+      <a href="#internship" class="nav-link" data-section="1"><span>02</span><span data-i18n="nav.internship">Internship</span></a>
+      <a href="#projects" class="nav-link" data-section="2"><span>03</span><span data-i18n="nav.projects">Projects</span></a>
+      <a href="#research" class="nav-link" data-section="3"><span>04</span><span data-i18n="nav.research">Research</span></a>
+      <a href="#work" class="nav-link" data-section="4"><span>05</span><span data-i18n="nav.work">Work</span></a>
+      <a href="#contact" class="nav-link" data-section="5"><span>06</span><span data-i18n="nav.contact">Contact</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" type="button" aria-label="Switch language">
+        <span class="language-option active" data-language="id">ID</span>
+        <span class="language-divider">/</span>
+        <span class="language-option" data-language="en">EN</span>
+      </button>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="story">
+    <div class="progress-rail" aria-hidden="true"><span class="progress-fill"></span></div>
+    <div class="slide-count"><strong>01</strong><span>/ 06</span></div>
+    <div class="slides">
+      <section class="slide hero-slide active" id="introduction" data-index="0">
+        <div class="slide-inner hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="intro.eyebrow">PORTFOLIO / 2026</span></p>
+            <h1 data-i18n="intro.title">Aisyah<br><em>Nur Aini</em></h1>
+            <p class="hero-description" data-i18n="intro.description">Saya merupakan lulusan D3 Teknik Informatika Politeknik Elektronika Negeri Surabaya (PENS) dengan pengalaman dalam pengembangan aplikasi berbasis website, pengelolaan informasi digital, dan pelayanan pelanggan.
+
+Selama masa perkuliahan dan magang, saya terlibat dalam pengembangan beberapa sistem informasi, mulai dari website layanan publik hingga aplikasi manajemen kegiatan dan rapat. Saya juga memiliki pengalaman bekerja di bidang pelayanan pelanggan yang membentuk kemampuan komunikasi, ketelitian, dan tanggung jawab dalam bekerja.
+
+Saya tertarik untuk terus mengembangkan kemampuan di bidang teknologi informasi, administrasi digital, dan pengelolaan sistem yang dapat memberikan manfaat dalam lingkungan kerja.</p>
+            <div class="hero-meta">
+              <span><b data-i18n="intro.educationLabel">Pendidikan</b><strong>D3 Teknik Informatika · PENS</strong></span>
+              <span><b data-i18n="intro.gpaLabel">IPK</b><strong>3.60 / 4.00</strong></span>
+            </div>
+            <button class="outline-button next-trigger" type="button" data-i18n="common.explore">Mulai perjalanan <span>↗</span></button>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-frame">
+              <img src="Gambar pas foto aisyah.jpeg" alt="Aisyah Nur Aini" onerror="this.style.display='none';this.parentElement.classList.add('image-missing')">
+              <div class="portrait-note"><span data-i18n="intro.portraitNote">curious mind<br>careful maker</span><span class="note-arrow">↘</span></div>
+            </div>
+            <div class="shape shape-orange"></div><div class="shape shape-sage"></div><span class="floating-year">2026</span>
+            <div class="skills-overview">
+              <article class="skill-group"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><div><h3 data-i18n="intro.technicalTitle">Technical Skills</h3><div class="skill-tags"><span data-i18n="intro.skillWebsiteDevelopment">Website Development</span><span data-i18n="intro.skillWebsiteManagement">Website Management</span><span>PHP Native</span><span>Python</span><span>Flask</span><span>MySQL</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Bootstrap</span><span>Dart &amp; Flutter</span><span data-i18n="intro.skillDatabase">Database Management</span><span data-i18n="intro.skillSpeech">Speech-to-Text Integration</span></div></div></article>
+              <article class="skill-group"><span class="skill-icon" aria-hidden="true">✦</span><div><h3 data-i18n="intro.toolsTitle">Tools</h3><div class="skill-tags"><span>Visual Studio Code</span><span>GitHub</span><span>Laragon</span><span>Microsoft Office</span></div></div></article>
+              <article class="skill-group"><span class="skill-icon" aria-hidden="true">↗</span><div><h3 data-i18n="intro.professionalTitle">Professional Skills</h3><div class="skill-tags"><span data-i18n="intro.skillDocuments">Digital Document Management</span><span data-i18n="intro.skillData">Data Management</span><span data-i18n="intro.skillCommunication">Communication</span><span data-i18n="intro.skillProblemSolving">Problem Solving</span><span data-i18n="intro.skillDetail">Attention to Detail</span><span data-i18n="intro.skillTeam">Team Collaboration</span></div></div></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide internship-slide" id="internship" data-index="1">
+        <div class="slide-inner">
+          <div class="section-heading"><p class="eyebrow">02 / <span data-i18n="nav.internship">INTERNSHIP</span></p><h2 data-i18n="internship.title">Learning by doing,<br><em>serving with purpose.</em></h2></div>
+          <div class="experience-layout internship-content">
+            <div class="timeline-card">
+              <span class="card-number">01</span><p class="card-kicker" data-i18n="internship.duration">6 BULAN · MAGANG</p>
+              <h3 data-i18n="internship.org">Kementerian Agama<br>Kabupaten Jombang</h3>
+              <div class="timeline-line"><span></span></div>
+              <p data-i18n="internship.summary">Membangun dan mendukung sistem digital yang membantu alur informasi serta administrasi di lingkungan kerja pemerintahan.</p>
+            </div>
+            <div class="project-list internship-projects">
+              <article class="mini-project ppid-project"><div class="mini-project-image"><img src="PPID.png" alt="PPID Kemenag website"><span>WEB</span></div><div><p class="card-kicker">PROJECT 01</p><h3>Website PPID Kemenag</h3><p data-i18n="internship.ppid">Mengembangkan website layanan informasi publik Kementerian Agama Kabupaten Jombang dari awal untuk memudahkan masyarakat mengakses informasi dan layanan PPID secara digital.</p><a class="project-link" href="https://jombang.kemenag.go.id/newppid/halaman_utama.php" target="_blank" rel="noopener noreferrer">Visit website ↗</a><div class="tech-list"><span>PHP Native</span><span>MySQL</span><span>HTML / CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div></article>
+              <article class="mini-project sinar-project"><div class="mini-project-image dual-image"><img src="sinar kembang  staff.jpeg" alt="Sinar Kembang staff role"><img src="sinar kembang kepala kantor.jpeg" alt="Sinar Kembang office head role"><span>WEB</span></div><div><p class="card-kicker">PROJECT 02</p><h3>Sinar Kembang</h3><p data-i18n="internship.sinarKembang">Berkontribusi pada pengembangan sistem dengan tiga role: staf, kepala divisi (kasi), dan kepala kantor untuk pemantauan kinerja.</p></div></article>
+            </div>
+          </div>
+          <div class="internship-gallery" aria-label="Dokumentasi magang">
+            <figure><img src="Foto magang.jpeg" alt="Dokumentasi magang Aisyah"><figcaption data-i18n="internship.gallery1">Dokumentasi kegiatan magang</figcaption></figure>
+            <figure><img src="Foto magang temen.jpeg" alt="Dokumentasi kegiatan magang"><figcaption data-i18n="internship.gallery2">Kolaborasi bersama tim</figcaption></figure>
+            <figure><img src="Foto Magang temen 2.jpeg" alt="Dokumentasi kegiatan magang bersama tim"><figcaption data-i18n="internship.gallery3">Pengalaman di lingkungan kerja</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide projects-slide" id="projects" data-index="2">
+        <div class="slide-inner">
+          <div class="section-heading"><div><p class="eyebrow">03 / <span data-i18n="nav.projects">PROJECTS</span></p></div></div>
+          <div class="project-grid">
+            <article class="feature-project project-remaskot"><div class="feature-image"><img src="Remaskot hasil.png" alt="ReMasKost recipe recommendation interface"></div><div class="project-info"><span class="project-index">01 — WEB APP</span><h3>ReMasKost</h3><p data-i18n="projects.remaskot">Aplikasi web rekomendasi resep masakan yang membantu pengguna menemukan ide menu berdasarkan bahan makanan dan peralatan memasak yang tersedia. Sistem mencocokkan bahan dan peralatan pengguna dengan data resep, lalu menampilkan rekomendasi yang sesuai.</p><div class="tech-list"><span>Python</span><span>Flask</span><span>MySQL</span><span>HTML / CSS</span></div></div></article>
+            <article class="feature-project project-jimun"><div class="feature-image"><img src="jimun.jpeg" alt="JiMun Android application"></div><div class="project-info"><span class="project-index">02 — MOBILE APP</span><h3>JiMun</h3><p data-i18n="projects.jimun">Aplikasi Android untuk informasi dan layanan imunisasi yang dilengkapi fitur pendaftaran, sistem antrean, kalender dan jadwal imunisasi, serta edukasi kesehatan.</p><div class="tech-list"><span>Dart</span><span>Flutter</span></div></div></article>
+          </div>
+          <div class="featured-sirana">
+            <div class="sirana-top"><div><p class="eyebrow">FINAL PROJECT</p><h2>SIRANA<br><em>KEMBANG</em></h2></div><div class="sirana-label"><span class="label-dot"></span><span data-i18n="sirana.label">Sistem Informasi Rapat & Agenda Kegiatan</span></div></div>
+            <div class="sirana-layout"><div class="sirana-copy"><p data-i18n="sirana.description">Aplikasi berbasis website yang saya kembangkan dari awal untuk membantu pengelolaan undangan, agenda, dan kegiatan rapat di lingkungan Kementerian Agama Kabupaten Jombang. Sistem ini mencakup template undangan digital, persetujuan admin, konfirmasi kehadiran, dashboard, riwayat aktivitas, serta transkripsi rekaman rapat dengan Speech-to-Text.</p><div class="feature-list"><span data-i18n="sirana.feature1">Undangan & agenda rapat</span><span data-i18n="sirana.feature2">Template undangan digital</span><span data-i18n="sirana.feature3">Konfirmasi kehadiran</span><span data-i18n="sirana.feature4">Dashboard & riwayat aktivitas</span><span data-i18n="sirana.feature5">Rekaman & transkripsi rapat</span><span data-i18n="sirana.feature6">Speech-to-text</span></div><div class="tech-list dark"><span>Python</span><span>Flask</span><span>MySQL</span><span>PyMySQL</span><span>HTML / CSS</span><span>JavaScript</span><span>Groq API</span><span>Whisper Large-v3</span></div></div>
+              <div class="sirana-screens"><figure class="screen"><img src="SIRANA KEMBANG ADMIN.png" alt="SIRANA KEMBANG admin dashboard"><figcaption data-i18n="sirana.adminCaption">Admin dashboard & approval flow</figcaption></figure><figure class="screen"><img src="SIRANA KEMBANG USER.png" alt="SIRANA KEMBANG user interface"><figcaption data-i18n="sirana.userCaption">User invitation & attendance flow</figcaption></figure><span class="screen-caption" data-i18n="sirana.caption">from idea to interface</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide research-slide" id="research" data-index="3">
+        <div class="slide-inner">
+          <div class="section-heading"><p class="eyebrow">05 / <span data-i18n="nav.research">RESEARCH</span></p><h2 data-i18n="research.title">From final project<br>to <em>the conversation.</em></h2></div>
+          <div class="research-layout"><div class="research-copy"><div class="paper-card"><span class="paper-stamp">ICAST-ES<br>2026</span><p class="card-kicker" data-i18n="research.paperLabel">PAPER / AUTHOR</p><h3>AI-Based Meeting Management System for Digital Invitations and Automatic Meeting Minutes Generation</h3><div class="paper-footer"><span data-i18n="research.author">Author · Aisyah Nur Aini</span><span>↗</span></div></div><p class="research-description" data-i18n="research.description">Penelitian mengenai pengembangan sistem manajemen rapat berbasis AI untuk pembuatan undangan digital dan notulensi rapat otomatis. Paper ini ditulis sebagai author dan dipresentasikan secara daring pada International Conference on Applied Science and Technology (ICAST-ES) 2026, dengan fokus pada Artificial Intelligence, Speech-to-Text, dan Meeting Management System.</p></div><div class="conference-card"><div class="conference-image"><img src="icast.jpeg" alt="ICAST-ES 2026 documentation"></div></div></div>
+        </div>
+      </section>
+
+      <section class="slide work-slide" id="work" data-index="4">
+        <div class="slide-inner work-inner"><div class="work-number">06</div><div class="work-copy"><p class="eyebrow" data-i18n="work.eyebrow">WORK EXPERIENCE</p><h2>People first.<br><em>Details matter.</em></h2><p data-i18n="work.description">Selain memiliki pengalaman di bidang teknologi informasi, saya juga bekerja sebagai Counter Staff di Go Cell. Pengalaman ini membantu saya mengembangkan kemampuan komunikasi, memahami kebutuhan pelanggan, serta menangani transaksi dengan teliti dan bertanggung jawab</p><div class="work-period"><strong>2023 — Present</strong><span>Go Cell / Counter Staff</span></div></div><div class="work-visual"><figure><img src="pelayanan pelanggan.jpeg" alt="Pelayanan pelanggan di Go Cell"><figcaption data-i18n="work.customerCaption">Pelayanan pelanggan & bantuan produk</figcaption></figure><figure><img src="ngetik data.jpeg" alt="Mengetik data stok di Go Cell"><figcaption data-i18n="work.stockCaption">Input data stok & pembaruan inventaris</figcaption></figure></div><div class="work-points"><div><span>01</span><p data-i18n="work.point1">Melayani pembelian pulsa, paket data, dan produk atau layanan konter lainnya.</p></div><div><span>02</span><p data-i18n="work.point2">Membantu pelanggan memilih produk atau layanan yang sesuai.</p></div><div><span>03</span><p data-i18n="work.point3">Melakukan transaksi dengan teliti, terutama saat memasukkan nomor tujuan.</p></div><div><span>04</span><p data-i18n="work.point4">Mencatat dan mengetik data stok barang serta memperbarui informasi persediaan.</p></div></div></div>
+      </section>
+
+      <section class="slide contact-slide" id="contact" data-index="5">
+        <div class="slide-inner contact-inner"><div class="contact-copy"><p class="eyebrow">07 / <span data-i18n="nav.contact">CLOSING</span></p><h2 data-i18n="contact.title">Let’s make<br><em>something useful.</em></h2><p data-i18n="contact.description">Terima kasih sudah menyimak perjalanan ini. Saya terbuka untuk kesempatan, percakapan, dan kolaborasi baru.</p><a class="email-link" href="mailto:aisyahnuraini965@gmail.com">aisyahnuraini965@gmail.com <span>↗</span></a></div>        <div class="contact-actions"><a href="mailto:aisyahnuraini965@gmail.com" class="contact-link"><span>EMAIL</span><strong>aisyahnuraini965@gmail.com ↗</strong></a><a href="tel:+6285736615552" class="contact-link"><span>PHONE</span><strong>0857 3661 5552 ↗</strong></a><a href="https://github.com/AisyahNura" target="_blank" rel="noopener noreferrer" class="contact-link"><span>GITHUB</span><strong>github.com/AisyahNura ↗</strong></a><a href="#" class="contact-link" data-placeholder-link><span>LINKEDIN</span><strong data-i18n="contact.placeholder">Add your link ↗</strong></a><a href="#" class="cv-button" data-placeholder-link data-i18n="contact.cvMissing">CV belum tersedia <span>↗</span></a></div><div class="closing-note">Aisyah Nur Aini <span>·</span> 2026</div></div>
+      </section>
+    </div>
+    <div class="slide-controls"><button class="control-button previous" type="button" aria-label="Previous slide">← <span data-i18n="common.previous">Previous</span></button><button class="control-button next" type="button" aria-label="Next slide"><span data-i18n="common.next">Next</span> →</button></div>
+    <div class="navigation-dots" aria-label="Slide navigation"></div>
+  </main>
+  <script src="js/language.js"></script><script src="js/main.js"></script>
+</body>
+</html>
