@@ -71,6 +71,22 @@ document.addEventListener("DOMContentLoaded", () => {
     movingDown ? next() : previous();
     setTimeout(() => { wheelLock = false; }, 700);
   }, { passive: false });
+  let touchStartY = 0;
+  document.querySelector(".story").addEventListener("touchstart", event => {
+    touchStartY = event.changedTouches[0].clientY;
+  }, { passive: true });
+  document.querySelector(".story").addEventListener("touchend", event => {
+    const distance = touchStartY - event.changedTouches[0].clientY;
+    if (Math.abs(distance) < 45 || wheelLock) return;
+    const activeSlide = slides[current];
+    const atTop = activeSlide.scrollTop <= 1;
+    const atBottom = activeSlide.scrollTop + activeSlide.clientHeight >= activeSlide.scrollHeight - 1;
+    const movingDown = distance > 0;
+    if ((movingDown && !atBottom) || (!movingDown && !atTop)) return;
+    wheelLock = true;
+    movingDown ? next() : previous();
+    setTimeout(() => { wheelLock = false; }, 700);
+  }, { passive: true });
 
   function applyLanguage(language) {
     document.documentElement.lang = language;
