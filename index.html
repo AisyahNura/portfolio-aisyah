@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/responsive.css?v=2">
 </head>
 <body>
   <header class="site-header">
@@ -49,9 +49,16 @@
           </div>
           <div class="editorial-bottom">
             <div class="editorial-intro">
-              <h1 data-i18n="intro.title">Aisyah<br><em>Nur Aini</em></h1>
-              <p class="hero-description" data-i18n="intro.description">Saya merupakan lulusan D3 Teknik Informatika Politeknik Elektronika Negeri Surabaya (PENS) dengan pengalaman dalam pengembangan aplikasi berbasis website, pengelolaan informasi digital, dan pelayanan pelanggan.</p>
-              <div class="editorial-actions"><button class="outline-button next-trigger" type="button" data-i18n="intro.exploreButton">Explore My Portfolio <span>↗</span></button><a class="outline-button secondary-button" href="#" data-placeholder-link data-i18n="intro.cvButton">Download CV <span>↓</span></a></div>
+              <div class="intro-copy-layout">
+                <div class="intro-copy">
+                  <h1 data-i18n="intro.title">Aisyah<br><em>Nur Aini</em></h1>
+                  <p class="hero-description" data-i18n="intro.description">Saya merupakan lulusan D3 Teknik Informatika Politeknik Elektronika Negeri Surabaya (PENS) dengan pengalaman dalam pengembangan aplikasi berbasis website, pengelolaan informasi digital, dan pelayanan pelanggan.</p>
+                  <div class="editorial-actions"><button class="outline-button next-trigger" type="button" data-i18n="intro.exploreButton">Explore My Portfolio <span>↗</span></button><a class="outline-button secondary-button" href="assets/file/CV Aisyah Nur Aini.pdf" download="CV Aisyah Nur Aini.pdf" data-i18n="intro.cvButton">Download CV <span>↓</span></a></div>
+                </div>
+                <figure class="intro-profile-photo">
+                  <img src="assets/images/Gambar pas foto aisyah.jpeg" alt="Pas foto Aisyah Nur Aini">
+                </figure>
+              </div>
             </div>
             <div class="hero-meta"><span><b data-i18n="intro.educationLabel">Pendidikan</b><strong>D3 Teknik Informatika · PENS</strong></span><span><b data-i18n="intro.gpaLabel">IPK</b><strong>3.60 / 4.00</strong></span></div>
           </div>
@@ -94,7 +101,7 @@
             <article class="feature-project project-jimun"><div class="feature-image"><img src="assets/images/jimun.jpeg" alt="JiMun Android application"></div><div class="project-info"><span class="project-index">02 — MOBILE APP</span><h3>JiMun</h3><p data-i18n="projects.jimun">Aplikasi Android untuk informasi dan layanan imunisasi yang dilengkapi fitur pendaftaran, sistem antrean, kalender dan jadwal imunisasi, serta edukasi kesehatan.</p><div class="tech-list"><span>Dart</span><span>Flutter</span></div></div></article>
           </div>
           <div class="featured-sirana">
-            <div class="sirana-top"><div><p class="eyebrow">FINAL PROJECT</p><h2>SIRANA<br><em>KEMBANG</em></h2></div><div class="sirana-label"><span class="label-dot"></span><span data-i18n="sirana.label">Sistem Informasi Rapat & Agenda Kegiatan</span></div></div>
+            <div class="sirana-top"><div><p class="eyebrow">FINAL PROJECT</p><h2>SIRANA<br><em>SIRANA KEMBANG</em></h2></div><div class="sirana-label"><span class="label-dot"></span><span data-i18n="sirana.label">Sistem Informasi Rapat & Agenda Kegiatan</span></div></div>
             <div class="sirana-layout"><div class="sirana-copy"><p data-i18n="sirana.description">Aplikasi berbasis website yang saya kembangkan dari awal untuk membantu pengelolaan undangan, agenda, dan kegiatan rapat di lingkungan Kementerian Agama Kabupaten Jombang. Sistem ini mencakup template undangan digital, persetujuan admin, konfirmasi kehadiran, dashboard, riwayat aktivitas, serta transkripsi rekaman rapat dengan Speech-to-Text.</p><div class="feature-list"><span data-i18n="sirana.feature1">Undangan & agenda rapat</span><span data-i18n="sirana.feature2">Template undangan digital</span><span data-i18n="sirana.feature3">Konfirmasi kehadiran</span><span data-i18n="sirana.feature4">Dashboard & riwayat aktivitas</span><span data-i18n="sirana.feature5">Rekaman & transkripsi rapat</span><span data-i18n="sirana.feature6">Speech-to-text</span></div><div class="tech-list dark"><span>Python</span><span>Flask</span><span>MySQL</span><span>PyMySQL</span><span>HTML / CSS</span><span>JavaScript</span><span>Groq API</span><span>Whisper Large-v3</span></div></div>
               <div class="sirana-screens"><figure class="screen"><img src="assets/images/SIRANA KEMBANG ADMIN.png" alt="SIRANA KEMBANG admin dashboard"><figcaption data-i18n="sirana.adminCaption">Admin dashboard & approval flow</figcaption></figure><figure class="screen"><img src="assets/images/SIRANA KEMBANG USER.png" alt="SIRANA KEMBANG user interface"><figcaption data-i18n="sirana.userCaption">User invitation & attendance flow</figcaption></figure><span class="screen-caption" data-i18n="sirana.caption">from idea to interface</span></div>
             </div>
@@ -114,12 +121,12 @@
       </section>
 
       <section class="slide contact-slide" id="contact" data-index="5">
-        <div class="slide-inner contact-inner"><div class="contact-copy"><p class="eyebrow">07 / <span data-i18n="nav.contact">CLOSING</span></p><h2 data-i18n="contact.title">Let’s make<br><em>something useful.</em></h2><p data-i18n="contact.description">Terima kasih sudah menyimak perjalanan ini. Saya terbuka untuk kesempatan, percakapan, dan kolaborasi baru.</p><a class="email-link" href="mailto:aisyahnuraini965@gmail.com">aisyahnuraini965@gmail.com <span>↗</span></a></div>        <div class="contact-actions"><a href="mailto:aisyahnuraini965@gmail.com" class="contact-link"><span>EMAIL</span><strong>aisyahnuraini965@gmail.com ↗</strong></a><a href="tel:+6285736615552" class="contact-link"><span>PHONE</span><strong>0857 3661 5552 ↗</strong></a><a href="https://github.com/AisyahNura" target="_blank" rel="noopener noreferrer" class="contact-link"><span>GITHUB</span><strong>github.com/AisyahNura ↗</strong></a><a href="#" class="contact-link" data-placeholder-link><span>LINKEDIN</span><strong data-i18n="contact.placeholder">Add your link ↗</strong></a><a href="#" class="cv-button" data-placeholder-link data-i18n="contact.cvMissing">CV belum tersedia <span>↗</span></a></div><div class="closing-note">Aisyah Nur Aini <span>·</span> 2026</div></div>
+        <div class="slide-inner contact-inner"><div class="contact-copy"><p class="eyebrow">07 / <span data-i18n="nav.contact">CLOSING</span></p><h2 data-i18n="contact.title">Let’s make<br><em>something useful.</em></h2><p data-i18n="contact.description">Terima kasih sudah menyimak perjalanan ini. Saya terbuka untuk kesempatan, percakapan, dan kolaborasi baru.</p><a class="email-link" href="mailto:aisyahnuraini965@gmail.com">aisyahnuraini965@gmail.com <span>↗</span></a></div>        <div class="contact-actions"><a href="mailto:aisyahnuraini965@gmail.com" class="contact-link"><span>EMAIL</span><strong>aisyahnuraini965@gmail.com ↗</strong></a><a href="tel:+6285736615552" class="contact-link"><span>PHONE</span><strong>0857 3661 5552 ↗</strong></a><a href="https://github.com/AisyahNura" target="_blank" rel="noopener noreferrer" class="contact-link"><span>GITHUB</span><strong>github.com/AisyahNura ↗</strong></a><a href="assets/file/CV Aisyah Nur Aini.pdf" target="_blank" rel="noopener noreferrer" class="cv-button" data-i18n="contact.cvView">View CV <span>↗</span></a></div><div class="closing-note">Aisyah Nur Aini <span>·</span> 2026</div></div>
       </section>
     </div>
     <div class="slide-controls"><button class="control-button previous" type="button" aria-label="Previous slide">← <span data-i18n="common.previous">Previous</span></button><button class="control-button next" type="button" aria-label="Next slide"><span data-i18n="common.next">Next</span> →</button></div>
     <div class="navigation-dots" aria-label="Slide navigation"></div>
   </main>
-  <script src="js/language.js"></script><script src="js/main.js"></script>
+  <script src="js/language.js?v=2"></script><script src="js/main.js?v=2"></script>
 </body>
 </html>

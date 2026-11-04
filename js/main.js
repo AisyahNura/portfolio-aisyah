@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
     progress.style.height = `${((index + 1) / slides.length) * 100}%`;
     current = index;
     history.replaceState(null, "", `#${slides[index].id}`);
-    setTimeout(() => { transitioning = false; }, 580);
+    setTimeout(() => { transitioning = false; }, 830);
   }
   function next() { goTo(current + 1 < slides.length ? current + 1 : 0); }
   function previous() { goTo(current - 1 >= 0 ? current - 1 : slides.length - 1); }
@@ -69,7 +69,7 @@ document.addEventListener("DOMContentLoaded", () => {
     event.preventDefault();
     wheelLock = true;
     movingDown ? next() : previous();
-    setTimeout(() => { wheelLock = false; }, 700);
+    setTimeout(() => { wheelLock = false; }, 900);
   }, { passive: false });
   let touchStartY = 0;
   document.querySelector(".story").addEventListener("touchstart", event => {
@@ -85,7 +85,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if ((movingDown && !atBottom) || (!movingDown && !atTop)) return;
     wheelLock = true;
     movingDown ? next() : previous();
-    setTimeout(() => { wheelLock = false; }, 700);
+    setTimeout(() => { wheelLock = false; }, 900);
   }, { passive: true });
 
   function applyLanguage(language) {
