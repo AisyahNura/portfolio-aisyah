@@ -36,11 +36,9 @@
 .internship-slide{background:#edf1e9}
 .projects-slide{background:#f4eee8}
 .research-slide{background:#e8eef0}
-.work-slide{background:#e7edf0}
 .internship-slide .slide-inner{background:#fbfcf8}
 .projects-slide .slide-inner{background:#fffaf6}
 .research-slide .slide-inner{background:#f8fbfb}
-.work-slide .slide-inner{background:#f8fbfc}
 .ppid-project{grid-template-columns:minmax(230px,.95fr) 1.05fr;gap:28px;padding:20px;background:#fffdf9;border:2px solid rgba(217,133,93,.35);box-shadow:0 12px 30px rgba(28,42,45,.08)}
 .ppid-project .mini-project-image{height:185px;background:#e8eee8}
 .ppid-project .mini-project-image img{height:100%;object-fit:contain}
@@ -199,7 +197,7 @@
 .editorial-topline{display:flex;justify-content:space-between;gap:20px;padding:4px 2px 18px;border-bottom:1px solid var(--line);color:var(--navy);font-size:10px;font-weight:700;letter-spacing:.16em}
 .editorial-topline span:last-child{color:var(--orange)}
 .editorial-stage{position:relative;display:grid;grid-template-columns:minmax(230px,.85fr) minmax(0,1.15fr);align-items:center;min-height:410px;overflow:hidden}
-.portfolio-word{position:relative;z-index:1;order:2;min-width:0;width:100%;overflow:hidden;transform:none;color:var(--navy);font:800 clamp(68px,10vw,155px)/.8 "Plus Jakarta Sans";letter-spacing:-.105em;text-align:right;white-space:nowrap;animation:editorialTextIn .8s ease both}
+.portofolio-word{position:relative;z-index:1;order:2;min-width:0;width:100%;overflow:hidden;transform:none;color:var(--navy);font:800 clamp(68px,10vw,155px)/.8 "Plus Jakarta Sans";letter-spacing:-.105em;text-align:right;white-space:nowrap;animation:editorialTextIn .8s ease both}
 .editorial-photo{position:relative;z-index:2;order:1;min-width:0;width:min(31vw,350px);height:395px;margin:0 auto;animation:editorialPhotoIn .9s .12s ease both}
 .editorial-photo img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;filter:saturate(.92);mix-blend-mode:normal}
 .editorial-year{position:absolute;z-index:3;right:4%;bottom:36px;color:var(--orange);font:700 11px "Plus Jakarta Sans";letter-spacing:.18em;writing-mode:vertical-rl}
@@ -264,7 +262,7 @@
 }
 
 /* Tulisan PORTFOLIO tidak lagi memenuhi layar */
-.hero-slide .portfolio-word {
+.hero-slide .portofolio-word {
   order: 1;
   width: 100%;
   min-width: 0;
@@ -277,13 +275,13 @@
   transform: none;
 }
 
-.hero-slide .portfolio-lockup {
+.hero-slide .portofolio-lockup {
   order: 2;
   min-width: 0;
   align-self: center;
 }
 
-.hero-slide .portfolio-name {
+.hero-slide .portofolio-name {
   display: block;
   margin-top: 12px;
   color: var(--orange);
@@ -327,18 +325,18 @@
   justify-self: center;
   align-self: end;
 }
-.hero-slide .portfolio-lockup {
+.hero-slide .portofolio-lockup {
   grid-column: 2;
   grid-row: 1;
   align-self: center;
 }
-.hero-slide .portfolio-word {
+.hero-slide .portofolio-word {
   font-size: clamp(52px, 7.8vw, 112px);
   line-height: .9;
   text-align: left;
   overflow: visible;
 }
-.hero-slide .portfolio-name {
+.hero-slide .portofolio-name {
   text-align: left;
   margin-top: 10px;
 }
@@ -424,7 +422,7 @@
     height: 240px;
   }
 
-  .hero-slide .portfolio-word {
+  .hero-slide .portofolio-word {
     font-size: clamp(42px, 7vw, 68px);
   }
 
@@ -459,7 +457,7 @@
     height: 210px;
   }
 
-  .hero-slide .portfolio-word {
+  .hero-slide .portofolio-word {
     font-size: clamp(35px, 10vw, 55px);
     letter-spacing: -.08em;
   }
@@ -469,7 +467,7 @@
     max-width: 205px;
   }
 
-  .hero-slide .portfolio-name {
+  .hero-slide .portofolio-name {
     margin-top: 7px;
     font-size: 9px;
     letter-spacing: .04em;
@@ -514,4 +512,191 @@
   .hero-slide .editorial-bottom {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.experience-category {
+  margin: -12px 0 16px;
+  color: var(--orange);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.career-section {
+  margin-top: 42px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.career-section > .eyebrow {
+  margin-bottom: 18px;
+}
+
+.career-section .work-inner {
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5vw;
+  align-items: start;
+}
+
+.career-section .experience-summary-card,
+.career-section .training-card {
+  display: grid;
+  grid-template-columns: minmax(190px, .75fr) minmax(0, 1.25fr);
+  grid-template-areas:
+    "period title"
+    "divider description";
+  gap: 14px 34px;
+  align-items: start;
+  min-height: 0;
+  margin: 0 0 24px;
+  padding: 24px 30px;
+  border-radius: 8px 34px 8px 34px;
+}
+
+.career-section .experience-summary-card > .card-kicker,
+.career-section .training-card > .card-kicker {
+  grid-area: period;
+  margin: 0;
+}
+
+.career-section .experience-summary-card h3,
+.career-section .training-card h3 {
+  grid-area: title;
+  margin: 0;
+  color: var(--cream);
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.career-section .experience-summary-card .timeline-line,
+.career-section .training-card .timeline-line {
+  grid-area: divider;
+  margin: 8px 0 0;
+}
+
+.career-section .experience-summary-card > p:last-child,
+.career-section .training-card > p:last-child {
+  grid-area: description;
+  max-width: 570px;
+  margin: 0;
+  color: #c6d0cc;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.career-section .work-inner .work-visual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  margin-left: 0;
+  gap: 12px;
+}
+
+.career-section .work-visual img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 717 / 1280;
+  object-fit: contain;
+  border-radius: 12px 12px 12px 3px;
+  background: var(--sage-light);
+}
+
+.career-section .training-card {
+  grid-template-columns: minmax(145px, .55fr) minmax(0, 1.45fr);
+  grid-template-areas:
+    "period title"
+    "provider title";
+  gap: 8px 30px;
+  align-items: center;
+  margin: 24px 0 0;
+  padding: 24px 32px;
+}
+
+.career-section .training-card .card-kicker {
+  align-self: end;
+}
+
+.career-section .training-card h3 {
+  align-self: center;
+  max-width: 580px;
+  font-size: clamp(22px, 2.4vw, 30px);
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+
+.career-section .training-card .timeline-line {
+  display: none;
+}
+
+.career-section .training-card > p:last-child {
+  grid-area: provider;
+  align-self: start;
+  color: #c6d0cc;
+}
+
+.career-section .work-points > div {
+  grid-template-columns: 24px 1fr;
+  gap: 12px;
+  padding: 16px 0 16px 18px;
+}
+
+.career-section .work-points p {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.training-details {
+  display: grid;
+  grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+  gap: 34px;
+  align-items: start;
+  margin-top: 26px;
+}
+
+.training-description {
+  margin: 0;
+  padding: 4px 0 4px 18px;
+  border-left: 2px solid var(--orange);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.training-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: 16px;
+  align-items: stretch;
+}
+
+.training-gallery figure {
+  min-width: 0;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px 14px 14px 4px;
+  background: var(--paper);
+}
+
+.training-gallery img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  border-radius: 8px 8px 8px 3px;
+  background: var(--cream);
+}
+
+.training-gallery figcaption {
+  min-height: 14px;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  line-height: 1.45;
+}
+
+.training-card {
+  position: relative;
 }

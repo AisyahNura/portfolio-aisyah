@@ -184,3 +184,33 @@
   .projects-slide .project-info p{font-size:11px;line-height:1.7}
   .projects-slide .project-info .tech-list{padding-top:15px}
 }
+
+@media(max-width:760px){
+  .career-section .experience-summary-card,
+  .career-section .training-card{display:block;padding:24px;margin-bottom:20px}
+  .career-section .experience-summary-card h3,
+  .career-section .training-card h3{margin:20px 0 15px;font-size:21px}
+  .career-section .experience-summary-card .timeline-line,
+  .career-section .training-card .timeline-line{margin:18px 0 20px}
+  .career-section .experience-summary-card>p:last-child,
+  .career-section .training-card>p:last-child{font-size:11px}
+  .career-section .work-inner{display:flex;flex-direction:column;gap:20px}
+  .career-section .work-visual{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .career-section .work-visual img{height:auto;aspect-ratio:717 / 1280;object-fit:contain}
+  .career-section .training-card{margin-top:24px}
+}
+
+@media(min-width:761px){
+  .career-section .experience-summary-card,
+  .career-section .training-card{grid-template-columns:minmax(180px,.7fr) minmax(0,1.3fr);gap:14px 26px}
+}
+
+@media(max-width:760px){
+  .training-details{grid-template-columns:1fr;gap:18px}
+  .training-description{padding-left:14px;font-size:12px;line-height:1.75}
+  .training-gallery{grid-template-columns:1fr;gap:12px}
+  .training-gallery figure{padding:7px}
+  .training-gallery img{height:250px}
+  .career-section .training-card{grid-template-columns:1fr;padding:24px}
+  .career-section .training-card h3{margin:12px 0 0;font-size:22px}
+}
